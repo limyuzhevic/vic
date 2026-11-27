@@ -1,0 +1,9 @@
+{
+  "title": "in this town (template)",
+  "duration": 12,
+  "beats": [
+    { "time": 0.0, "text": "In this town, something was very wrong.", "camera": "low", "action": "hero looks around" },
+    { "time": 4.0, "text": "Nobody knew who was behind it.", "camera": "close", "action": "hero steps forward" },
+    { "time": 8.0, "text": "Until it was standing right behind them.", "camera": "wide", "action": "reveal villain" }
+  ]
+}

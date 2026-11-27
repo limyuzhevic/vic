@@ -1,0 +1,19 @@
+{
+  "name": "andios",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "andios — a helper to make short (~under 1 min) blocky Roblox-style 'in this town' videos with three.js.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "new": "node scripts/new-video.mjs"
+  },
+  "dependencies": {
+    "three": "^0.169.0"
+  },
+  "devDependencies": {
+    "vite": "^5.4.0"
+  }
+}

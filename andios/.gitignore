@@ -1,0 +1,13 @@
+# dependencies
+node_modules/
+
+# build output
+dist/
+
+# generated video folders (keep the template, ignore user content)
+videos/*
+!videos/.gitkeep
+
+# os / editor
+.DS_Store
+*.log
